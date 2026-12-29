@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ShoukatFun" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">#090A0E</item>
+    </style>
+</resources>

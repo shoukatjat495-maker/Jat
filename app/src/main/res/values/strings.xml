@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">SHOUKAT FUN</string>
+    <string name="brand_tagline">Official Creator &amp; Entertainment Hub</string>
+    <string name="welcome_title">Welcome to SHOUKAT FUN</string>
+    <string name="welcome_subtitle">Official hub for videos, Shorts, updates, and direct contact with Shoukat Ali Jat.</string>
+    <string name="channel_handle">@shoukatalijat-y1d</string>
+    <string name="channel_url">https://youtube.com/@shoukatalijat-y1d</string>
+    <string name="channel_subscribe_url">https://www.youtube.com/@shoukatalijat-y1d?sub_confirmation=1</string>
+    <string name="owner_name">Shoukat Ali Jat</string>
+    <string name="owner_role">Founder &amp; Content Creator</string>
+    <string name="owner_email">shoukatjat495@gmail.com</string>
+    <string name="owner_phone">03113030941</string>
+    <string name="owner_phone_intl">+923113030941</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_videos">Videos</string>
+    <string name="nav_channel">Channel</string>
+    <string name="nav_contact">Contact</string>
+    <string name="nav_more">More</string>
+
+    <!-- Actions -->
+    <string name="action_subscribe_on_youtube">Subscribe on YouTube</string>
+    <string name="action_subscribe_now">Subscribe Now</string>
+    <string name="action_visit_channel">Visit YouTube Channel</string>
+    <string name="action_watch_videos">Watch Videos</string>
+    <string name="action_share_channel">Share Channel</string>
+    <string name="action_call_now">Call Now</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_send_email">Send Email</string>
+    <string name="action_refresh">Refresh Feed</string>
+    <string name="action_retry">Try Again</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_share_app">Share App</string>
+    <string name="action_toggle_theme">Toggle Theme</string>
+    <string name="action_back">Back</string>
+    <string name="action_open_youtube">Open in YouTube</string>
+    <string name="action_watch_all">View All</string>
+
+    <!-- Section titles -->
+    <string name="section_latest_videos">Latest Videos</string>
+    <string name="section_popular_videos">Popular Videos</string>
+    <string name="section_official_channel">Official Channel</string>
+    <string name="section_quick_connect">Quick Connect</string>
+    <string name="section_explore">Explore More</string>
+
+    <!-- Secondary screens -->
+    <string name="screen_about_me">About Me</string>
+    <string name="screen_my_channel">My YouTube Channel</string>
+    <string name="screen_videos_gallery">Videos Gallery</string>
+    <string name="screen_contact_us">Contact Us</string>
+    <string name="screen_social_media">Social Media</string>
+    <string name="screen_share_app">Share App</string>
+
+    <!-- States & Info -->
+    <string name="live_feed_badge">LIVE FROM YOUTUBE</string>
+    <string name="no_fake_metrics_note">Live stats load directly from the official YouTube channel feed.</string>
+    <string name="empty_videos_title">No Live Feed Videos Loaded</string>
+    <string name="empty_videos_subtitle">Could not load videos right now. Check your internet connection or tap below to watch everything live on YouTube.</string>
+    <string name="loading_videos">Fetching latest uploads from @shoukatalijat-y1d…</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="no_app_found">No compatible app found on this device.</string>
+    <string name="share_channel_text">Check out the official SHOUKAT FUN YouTube channel (@shoukatalijat-y1d) by Shoukat Ali Jat: https://youtube.com/@shoukatalijat-y1d</string>
+    <string name="share_app_text">Download &amp; explore SHOUKAT FUN — the official creator app of Shoukat Ali Jat. Subscribe on YouTube: https://youtube.com/@shoukatalijat-y1d</string>
+    <string name="email_subject">Inquiry from SHOUKAT FUN App</string>
+    <string name="whatsapp_prefill">Assalam-o-Alaikum Shoukat Ali Jat, I reached out from the SHOUKAT FUN official app.</string>
+    <string name="about_bio_paragraph_1">Welcome to the official digital home of Shoukat Ali Jat, creator of SHOUKAT FUN (@shoukatalijat-y1d). Built with passion for audiences who enjoy authentic, uplifting, and engaging short-form and video content.</string>
+    <string name="about_bio_paragraph_2">Through this app you can jump straight to the official YouTube channel, browse real live uploads and popular clips when online, and reach out directly via phone, WhatsApp, or email for collaborations and feedback.</string>
+    <string name="theme_dark">Dark Studio</string>
+    <string name="theme_light">Light Editorial</string>
+    <string name="content_desc_brand_logo">SHOUKAT FUN official brand logo</string>
+    <string name="content_desc_hero_banner">SHOUKAT FUN cinema studio banner</string>
+    <string name="content_desc_studio_showcase">Creator studio camera showcase</string>
+    <string name="content_desc_video_placeholder">Video gallery illustration</string>
+    <string name="content_desc_play_video">Play video on YouTube</string>
+    <string name="content_desc_channel_verified">Official verified creator channel</string>
+    <string name="version_label">Version 1.0 • Official Release</string>
+</resources>

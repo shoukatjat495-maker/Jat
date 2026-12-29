@@ -1,0 +1,8 @@
+{
+  "name": "Remix SHOUKAT FUN",
+  "description": "Official creator app for SHOUKAT FUN featuring YouTube channel access, live videos gallery, contact actions, and brand showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
